@@ -1,3 +1,4 @@
+import "katex/dist/katex.min.css";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 

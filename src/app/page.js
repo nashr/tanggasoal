@@ -4,43 +4,11 @@ import { useState, useEffect } from "react";
 
 function TanggaLogo({ className = "w-10 h-10" }) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 128 128"
+    <img
+      src="/tanggasoal.svg"
+      alt="TanggaSoal Logo"
       className={className}
-      fill="none"
-      aria-label="TanggaSoal Logo"
-    >
-      <rect width="128" height="128" rx="28" fill="#F8FAFC" />
-      <rect x="2" y="2" width="124" height="124" rx="26" stroke="#E2E8F0" strokeWidth="4" />
-      <path
-        d="M 25 89 Q 25 84 30 84 L 51 84 L 51 69 Q 51 64 56 64 L 77 64 L 77 104 L 30 104 Q 25 104 25 99 Z"
-        fill="#253659"
-      />
-      <path
-        d="M 77 47 Q 77 42 82 42 L 98 42 Q 103 42 103 47 L 103 99 Q 103 104 98 104 L 77 104 Z"
-        fill="#0D9488"
-      />
-      <path
-        d="M 92 14.5 Q 94.4 21.6 101.5 24 Q 94.4 26.4 92 33.5 Q 89.6 26.4 82.5 24 Q 89.6 21.6 92 14.5 Z"
-        fill="#F59E0B"
-      />
-      <path
-        d="M 35 77 Q 42 50 59 57"
-        stroke="#0D9488"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-        strokeDasharray="1 5.5"
-        opacity="0.65"
-      />
-      <path
-        d="M 65 57 Q 71 29 85 37"
-        stroke="#0D9488"
-        strokeWidth="3.8"
-        strokeLinecap="round"
-      />
-      <circle cx="85" cy="37" r="2.8" fill="#0D9488" />
-    </svg>
+    />
   );
 }
 
@@ -123,30 +91,12 @@ export default function HomePage() {
 
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
             <a href="#cara-kerja" className="hover:text-[#253659] transition-colors">
-              Cara Kerja
-            </a>
-            <a href="#coba-soal" className="hover:text-[#253659] transition-colors">
-              Coba Soal
+              Metode
             </a>
             <a href="#untuk-orang-tua" className="hover:text-[#253659] transition-colors">
               Untuk Orang Tua
             </a>
           </nav>
-
-          <div className="flex items-center gap-3">
-            <a
-              href="#coba-soal"
-              className="hidden sm:inline-flex px-4 py-2 text-sm font-semibold text-[#253659] hover:bg-slate-200/60 rounded-xl transition-colors"
-            >
-              Masuk
-            </a>
-            <a
-              href="#coba-soal"
-              className="px-4 py-2 text-sm font-semibold text-white bg-[#0D9488] hover:bg-[#0B7C72] rounded-xl shadow-sm transition-all"
-            >
-              Mulai Gratis
-            </a>
-          </div>
         </div>
       </header>
 
@@ -156,15 +106,10 @@ export default function HomePage() {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
             {/* Left Copy */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#253659]/8 border border-[#253659]/15 text-xs font-semibold text-[#253659]">
-                <span className="w-2 h-2 rounded-full bg-[#F59E0B]" />
-                Persiapan UTBK-SNBT &amp; Ujian Sekolah • Kurikulum Merdeka
-              </div>
-
               <h1 className="font-heading text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-[#253659] leading-[1.15] tracking-tight">
                 Setiap Soal Adalah{" "}
                 <span className="text-[#0D9488]">Satu Anak Tangga</span> Menuju
-                Kampus Impian.
+                Kemahiran.
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
@@ -179,13 +124,13 @@ export default function HomePage() {
                   href="#coba-soal"
                   className="px-6 py-3.5 rounded-xl bg-[#0D9488] hover:bg-[#0B7C72] text-white font-semibold text-sm sm:text-base shadow-md shadow-[#0D9488]/20 transition-all"
                 >
-                  Coba Tantangan Tangga #1
+                  Mulai
                 </a>
                 <a
-                  href="#untuk-orang-tua"
+                  href="#coba-soal"
                   className="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-[#253659] border border-slate-200 font-semibold text-sm sm:text-base transition-all"
                 >
-                  Lihat Laporan Orang Tua
+                  Coba Soal
                 </a>
               </div>
 
